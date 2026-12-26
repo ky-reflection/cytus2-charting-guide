@@ -11,7 +11,8 @@
 | [SESSION.md](SESSION.md) | 已回答和未回答的题号、当前停留位置、续接方式与容易写错的要点 |
 | [author-interview.md](author-interview.md) | 稳定的问题编号与作者原话，是整理时的核对依据 |
 | [interview-notes.md](interview-notes.md) | 按主题组织的论点，允许依据新增口述继续修订 |
-| [writing-outline.md](writing-outline.md) | 全书脉络、章节段落任务及材料缺口 |
+| [reading-plan.md](reading-plan.md) | 新的章节组织讨论稿和常见配置图例设想 |
+| [writing-outline.md](writing-outline.md) | 原章节提纲，供查找访谈材料和案例缺口 |
 | [sostenuto-supplement.md](sostenuto-supplement.md) | 初探的局部补充试稿及留给后文的设计论点 |
 
 `author-interview.md` 中的“已有口述材料”与整理稿性质不同：前者保留作者原话，后者是 AI 对这些原话的组织。遇到含义、强度或条件不一致时，回查原话及后续解释。
