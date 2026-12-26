@@ -4,7 +4,7 @@
 
 ## 传统乐理中的节奏结构
 
-现代的音乐记谱系统形成于 16 世纪。[音符时值](https://en.wikipedia.org/wiki/Note_value)表示音符的相对时长，通过音符头的纹理或形状、是否有符干以及是否有旗帜/连杆/钩/尾巴来表示。未修饰的音符时值是二的分数次幂，例如全音符、二分音符、四分音符等，如下表所示。
+现代的音乐记谱系统形成于 16 世纪。[音符时值](https://en.wikipedia.org/wiki/Note_value)表示音符的相对时长，通过音符头的纹理或形状、是否有符干以及是否有旗帜/连杆/钩/尾巴来表示。下表中的基本时值从全音符开始，依次减半。
 
 | 美式术语           | 英式术语       | 全音符的比例 |
 | ------------------ | -------------- | ------------ |
@@ -41,9 +41,9 @@
 
 ### Cowell 的 New Musical Resources
 
-Henry Cowell 在 1930 年发布了 New Musical Resources of Music 一书，在书中，考威尔讨论了他在作品中使用的各种创新节奏和和声概念（以及其他仍完全是推测性的概念）。他谈到了泛音列及“它在音乐历史上所产生的影响，所有时代的许多音乐材料都与之相关，以及通过各种方式以多种不同方式应用其原理，可以组装出丰富的音乐材料调色板。”这本书在随后的几十年里对美国音乐先锋派产生了深远影响。
+Henry Cowell 在 1930 年发布了 New Musical Resources 一书，在书中，考威尔讨论了他在作品中使用的各种创新节奏和和声概念（以及其他仍完全是推测性的概念）。他谈到了泛音列及“它在音乐历史上所产生的影响，所有时代的许多音乐材料都与之相关，以及通过各种方式以多种不同方式应用其原理，可以组装出丰富的音乐材料调色板。”这本书在随后的几十年里对美国音乐先锋派产生了深远影响。
 
-他在这本书中论证了节奏与谐波之间的数学对应关系，提出了一大堆很先锋的东西，其中包括本文关心的 12 分音符。他在作品如 *[Fabric](https://imslp.org/wiki/Fabric,_HC_307_(Cowell,_Henry))*（1917）中实际使用了这些非标准的音符时值，如下图所示，~~符号非常的乱七八糟~~。
+他在这本书中论证了节奏与谐波之间的数学对应关系，提出了一大堆很先锋的东西，其中包括本文关心的 12 分音符。他在作品如 *[Fabric](https://imslp.org/wiki/Fabric,_HC_307_(Cowell,_Henry))*（1920）中实际使用了这些非标准的音符时值，如下图所示，~~符号非常的乱七八糟~~。
 
 ![image-20250619175749405](./TwelfthNote.assets/image-20250619175749405.png)
 
@@ -51,7 +51,7 @@ Henry Cowell 在 1930 年发布了 New Musical Resources of Music 一书，在�
 
 ### Thomas Adès: Traced Overhead
 
-英国作曲家 Thomas Adès 在其钢琴作品 [Traced Overhead](https://www.fabermusic.com/music/traced-overhead-2708/) 中，大量使用了诸如 5/12、7/12、3/10 等非典型拍号，实质上相当于以“十二分音符”为最小节拍单位。
+英国作曲家 Thomas Adès 在钢琴作品 [Traced Overhead](https://www.fabermusic.com/music/traced-overhead-2708/) 中使用了多种非常规拍号。看第一张图开头的 5/12 和第二张图最右侧的 11/12。分母 12 表示以全音符的十二分之一为单位，分子 5 和 11 分别表示一小节有多少个这样的单位。
 
 ![image-20250619181130767](./TwelfthNote.assets/image-20250619181130767.png)
 
@@ -61,30 +61,25 @@ Henry Cowell 在 1930 年发布了 New Musical Resources of Music 一书，在�
 
 在 Jason Alder 的博客文章 [The Sixth Note: Dealing with Irrational Time Signatures](https://www.jasonalder.com/blog/2014/06/04/the-sixth-note-dealing-with-irrational-time-signatures/) 中，作者尝试从演奏实践的角度梳理和解构这些非标准拍号的应用。他将这些拍号称作 irrational time signatures，即“无理拍号”。
 
-需要指出的是，此处的“无理”并不特指数学意义上的无理数（如 $\sqrt{2}$），而是泛指那些不能通过常见分数结构简明地表示节奏比例的拍号（如 5/6 拍、7/12 拍）。这类拍号往往用于临时构建不对称节奏片段，使得音乐呈现出瞬态的不稳定性与张力。
+这里的“无理”和数学上的无理数（如 $\sqrt{2}$）无关。5/6、7/12 当然都是有理数。特别之处在于，这些拍号的分母不是 2 的幂。
 
 Alder 也指出，相比 Cowell 等先锋作曲家的系统性理论，这类写法在当代音乐中更多被视作表现手段，而非体系性的节奏架构。他建议演奏者以“等效时值换算”的方式处理这类节拍，即将其转译为可以与标准拍号对齐的比例结构，以便于阅读与演奏。
-
-
-
 
 ### Justeen Wheatley: The Use of Irrational Time Signatures
 
 2019 年，Justeen Wheatley 提交的荣誉论文 [The Use of Irrational Time Signatures in Thomas Adès’ Works](https://www.researchgate.net/publication/339182496_The_Use_of_Irrational_Time_Signatures_in_Thomas_Ades'_Works) 对“无理拍号”（irrational time signatures）在当代先锋音乐中的运用，尤其是在英国作曲家 Thomas Adès 作品中的具体表现，进行了系统性的分析。该文在理论与实例之间架起了桥梁，对非标准节拍单位的理论根基、实践方式及其表达意图作出了深入阐释。
 
-首先，论文明确指出，“irrational time signature” 一词虽以“无理”命名，却并不等同于数学中无法表示为有理数的“无理数”，而是指拍号中出现的分母非 2 的幂（如 5、6、10、12 等）。它们的“非理性”本质上在于它们打破了传统节奏单位二分结构的规范性，从而引发阅读与演奏上的挑战，但也为作曲者提供了更高的表达自由度。
+以 2/6、3/10 和 5/12 为例，它们的时值单位分别是全音符的六分之一、十分之一和十二分之一。即使只看分子相同的 2/6 和 2/4，在同一速度基准下，前者一小节的时长也只有后者的三分之二。
 
-论文援引了 Cowell 在 New Musical Resources 中的理论，即将泛音列所揭示的比例结构拓展至节奏领域，认为节拍亦可构建为类似谐波体系的比值组合。因此，使用如 2/6、3/10、5/12 等拍号，就相当于引入了与泛音结构“协调”的非等距节奏网格。Wheatley 特别指出 Cowell 对“2/6”和“2/4”两者的分析：前者与后者在听感上可能相近，但其强调的位置和内部节奏的张力完全不同。
+Wheatley 分析了 Adès 的多部作品（如 Traced Overhead、Piano Quintet 和 Totentanz）。其中，以下三种用途和我们讨论的节奏有关。
 
-Wheatley 接着通过分析 Adès 多部作品（如 Traced Overhead、Piano Quintet、Totentanz）归纳出 irrational time signatures 的三种主要用途：
-
-* 辅助阅读（Ease of Reading）：相比传统附点或复合拍号，使用诸如 2/6、3/10 更直接反映复杂的 tuplets（切分音组），有时还能简化乐谱的连杆与节拍划分，使谱面更清晰。
+* 辅助阅读（Ease of Reading）：相比传统附点或复合拍号，使用诸如 2/6、3/10 更直接反映复杂的 tuplets（连音组），有时还能简化乐谱的连杆与节拍划分，使谱面更清晰。
 
 * 制造混乱感（Tumultuous Passages）：在高潮段落中，通过不断变化的非标准拍号强化节奏不稳定感与结构张力。
 
 * 节奏装饰（Rhythmic Ornamentation）：用于微妙地扭曲旋律节奏、延长短语、制造假象的加速与减速等，增强音乐表情。
 
-此外，Adès 并非每次都一致采用完全的 tuplet 标记。有时他省略括号和数字，仅通过上下文和拍号提示（例如 5/12 中默认每拍为五连音）来推断节奏关系。这种做法虽然初看难以阅读，但也反映出他对演奏者节奏感知能力的信赖。
+有时，Adès 会省略连音的括号和数字，让演奏者从拍号的分母推断时值。回到开头的问题，音游玩家说的一个“12 分音符”，恰好和八分音符三连音中的一个音等长。5/12 这一小节容得下五个这样的时值，可以数成一组三连音再加两个同样长的音。分子 5 表示这一小节有五个时值单位，和五连音无关（参见 Wheatley 论文图 5 及第 77 页对《Totentanz》的分析）。
 
 ## 结语
 
@@ -110,5 +105,5 @@ Wheatley 接着通过分析 Adès 多部作品（如 Traced Overhead、Piano Qui
 >
 > 1. Faber Music - Thomas Adès: [Traced Overhead](https://www.fabermusic.com/music/traced-overhead-2708/score)
 > 2. Jason Alder - [The Sixth Note: Dealing with Irrational Time Signatures](https://www.jasonalder.com/blog/2014/06/04/the-sixth-note-dealing-with-irrational-time-signatures/)
-> 3. Martineau, Jason. *The Use of Irrational Time Signatures*. (2019)
+> 3. Wheatley, Justeen. [*The Use of Irrational Time Signatures in Thomas Adès’ Works*](https://www.researchgate.net/publication/339182496_The_Use_of_Irrational_Time_Signatures_in_Thomas_Ades'_Works). University of Melbourne (2019).
 > 4. Cowell H. New musical resources[M]. Cambridge University Press, 1996.
