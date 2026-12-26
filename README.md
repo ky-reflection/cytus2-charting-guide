@@ -10,4 +10,4 @@
 
 ## 写作草稿
 
-`draft` 分支收录[作者访谈、整理稿和章节提纲](drafts/README.md)。[交接记录](drafts/SESSION.md) 列出了已回答的问题和待补的案例。写作材料公开可读，站点发布仍使用 `main` 分支的 `docs/`。
+续写前请先同步 `draft` 分支，阅读[写作约定与五乐章提纲](drafts/reading-plan.md)和[当前交接](drafts/SESSION.md)。[写作材料](drafts/README.md)公开可读，教程按阶段发布，正式站点使用 `main` 分支的 `docs/`。

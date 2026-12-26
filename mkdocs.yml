@@ -1,4 +1,4 @@
-site_name: Cytus II  简明制谱教程
+site_name: Cytus II 简明制谱教程
 site_author: 空吟_Reflection
 repo_name: cytus2-charting-guide
 repo_url: https://github.com/ky-reflection/cytus2-charting-guide
@@ -94,19 +94,21 @@ extra_javascript:
 
 nav:
   - "前言": index.md
-  - 概览:
+  - "I. Adagio · 准备工作与基础知识":
       - "准备工作": Basic/Adagio.md
       - "背景知识": Basic/Adagietto.md
-  - 新手上路:
-      - "Cytus II 谱面初探": Qualified/Sostenuto.md
-      - "采音": Qualified/Sostenuto1.md
-      - "配置": Qualified/Sostenuto2.md
-      - "结构": Qualified/Sostenuto3.md
-  - 进阶探索:
-      - "对音与选轨": Advanced/Accelerando.md
+  - "II. Sostenuto · 谱面的构成":
+      - "谱面初探": Qualified/Sostenuto.md
+  - "III. Accelerando · 对音与选轨":
+      - "听歌与采音": Qualified/Sostenuto1.md
+      - "选轨与声部变化": Advanced/Accelerando.md
+  - "IV. Stringendo · 配置与局部设计":
+      - "配置与摆位": Qualified/Sostenuto2.md
       - "键型与局部设计": Advanced/Stringendo.md
+  - "V. Con Fuoco, Ma Non Troppo · 全曲结构与表达":
+      - "全曲规划": Qualified/Sostenuto3.md
       - "段落与密度分布": Advanced/Con-Fuoco-Ma-Non-Troppo.md
-  - "谱面完成之后": Basic/A-Tempo.md
-  - "后记": Basic/Dolce-Lento.md
-  - 附录:
+  - "A Tempo · 谱面完成之后": Basic/A-Tempo.md
+  - "Dolce, Lento · 后记": Basic/Dolce-Lento.md
+  - "Ad Libitum · 附录":
       - "非常规拍号讨论": Appendix/TwelfthNote.md
