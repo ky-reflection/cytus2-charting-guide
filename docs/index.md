@@ -6,14 +6,18 @@
 
 Cytus 系列自制历史悠久，你可以轻松地在互联网上找到各个时期的文档，其中的大部分至今仍有一定的参考价值。[Cytoid wiki](https://sites.google.com/site/cytoidcommunity) 也集成了不少资料，包括音频处理和谱面打包的注意事项。
 
-划时代的优秀制谱器 [Cylheim](https://cylheim.horiztar.com/)（[GitHub 发布页](https://github.com/Horiztar/Cylheim-Desktop/releases)）有着完善的 [wiki 文档](https://github.com/Horiztar/Cylheim-Windows/wiki)和[视频教程](https://www.bilibili.com/video/BV1Ly4y1m7Np)。制谱方面，优质的官谱和自制谱能够提供帮助，在社群中，很多优秀谱师也不吝于给出指导。
+假设你已经写完了一首歌的第一遍副歌。现在第二遍来了，听起来和第一遍一模一样。
 
-现有的信息是丰富的，只需要一定的查找和自学能力，每个人都可以轻松上手 Cytus II 自制。我希望，这一篇教程能够为有意愿努力的爱好者节省时间、降低试错成本。
+可以直接复制粘贴吗？
 
-这篇教程将整合上手制谱需要的知识，并探讨以下两个问题：
+我觉得可以。前提是你确实回去听了听，两遍真的没什么区别。
 
-!!! info "Qualified"
-    一张合格的 Cytus II 谱面是什么样的？
+要是第二遍多了一把很抢耳的电吉他呢？要是只在原来就有音的位置上叠了一层鼓呢？同样是多了一条音轨，值得你动手改的地方可能很不一样。
 
-!!! example "Advanced"
-    一张优秀的 Cytus II 谱面是什么样的？
+写谱的时候，我们经常要做这样的取舍。
+
+这篇教程写给有一定游玩经验、想试着自己写谱的玩家。没接触过自制谱社区也没关系，常用的叫法我们会简单介绍。至于怎么打交互，就留给各位自行练习了。
+
+我们会从准备音频和认识谱面开始，接着聊聊听歌时怎么选音、落到谱面上怎么摆，最后再回头看看，这些选择放进整首歌里还合不合适。
+
+教程中的操作以 [Cylheim 4.x](https://github.com/Horiztar/Cylheim-Desktop/releases) 为例。用过制谱器的读者，可以直接从自己感兴趣的地方读起。

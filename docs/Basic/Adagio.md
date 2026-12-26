@@ -11,23 +11,15 @@
 
 ## 工作环境
 
-在这里，我会列出你可能需要的大部分软件，你需要提前准备好这些软件以及其运行环境，并对软件的使用有一定程度的了解。
-
-几乎所有相关软件的使用文档或教程视频都能够在互联网上获取。一部分软件资源可以在 Cytoid 官方群群文件找到。
-
-### 音频工具
-
-免费开源的 [Audacity](https://www.audacityteam.org/) 或 FL Studio、Adobe Audition 等，可以使用[格式工厂](http://www.pcfreetime.com/formatfactory/CN/index.html)辅助格式转换。
-
-### BPM 工具
-
-[MixMeister BPM Analyzer](https://www.mixmeister.com/bpm-analyzer.html) 或其他可以测定 BPM 的软件、网站（如 [TimingAnlyz](https://osu.ppy.sh/users/126198)、[BPM 查询器](https://vocalremover.org/zh/key-bpm-finder)）。
+如果只需要测 BPM、对齐起拍点、截取预览音频，装好 [Cylheim 4.20 或更新版本](https://github.com/Horiztar/Cylheim-Desktop/releases) 就可以开始了。需要剪歌或做更细致的音频处理时，再选用其他工具。
 
 ### 制谱工具
 
-**Cylheim**（支持 Windows、macOS 与 Linux，从[官方网站](https://cylheim.horiztar.com/)或 [GitHub Releases](https://github.com/Horiztar/Cylheim-Desktop/releases) 获取，[Microsoft Store](https://www.microsoft.com/zh-cn/p/cylheim/9pcczswg973k) 渠道仅有旧版；使用方法参见 [wiki](https://github.com/Horiztar/Cylheim-Windows/wiki) 和[视频教程](https://www.bilibili.com/video/BV1Ly4y1m7Np)；macOS 用户若遇到安全隔离提示，可参考官网提供的终端命令处理）
+[Cylheim](https://cylheim.horiztar.com/) 支持 Windows、macOS 和 Linux，可以从 [GitHub Releases](https://github.com/Horiztar/Cylheim-Desktop/releases) 下载。旧版 [Wiki](https://github.com/Horiztar/Cylheim-Windows/wiki) 和[视频教程](https://www.bilibili.com/video/BV1Ly4y1m7Np) 仍可参考，部分界面和操作与 4.x 有出入。
 
-![image-20230316114102079](Adagio.assets/image-20230316114102079-1715617193050-1.png)
+### 其他工具
+
+剪歌可以用免费开源的 [Audacity](https://www.audacityteam.org/)，也可以用 FL Studio、Adobe Audition 等自己熟悉的软件。想对照另一个工具的 BPM 检测结果，可以试试 [MixMeister BPM Analyzer](https://www.mixmeister.com/bpm-analyzer.html) 或 [BPM 查询器](https://vocalremover.org/zh/key-bpm-finder)。
 
 ## 音频处理
 
@@ -42,7 +34,11 @@ WAV 格式的音频同样适用于制作谱面，但由于其较高的空间占�
 
 ### BPM
 
-先测出音乐的 BPM（beats per minute）。你可以使用 MixMeister BPM Analyzer，也可以参考 [sdvx.in](https://sdvx.in/) 等网站提供的信息，或从 BMS 谱面中获取 BPM（推荐 [BMS SEARCH](https://bmssearch.net/) 和 [iBMSC](https://www.cs.mcgill.ca/~ryang6/iBMSC/) ）。
+在 Cylheim 的「工具」菜单里选择「检测 BPM…」。可以分析整首歌，也可以先选一段节奏清楚的片段。结果中会列出估计的 BPM 和片段内第一个拍点在原音频中的时间。这个拍点未必是小节的第一拍。
+
+把 BPM 填入谱面后，可以在播放设置里打开「节拍器」，分别听听开头和靠后的段落。对于恒定 BPM 的曲子，如果起初合拍，越往后偏得越远，先回头核对 BPM。
+
+也可以参考 [sdvx.in](https://sdvx.in/) 等网站提供的信息，或从 BMS 谱面中获取 BPM（推荐 [BMS SEARCH](https://bmssearch.net/) 和 [iBMSC](https://www.cs.mcgill.ca/~ryang6/iBMSC/) ）。
 
 你也可以手动测量 BPM，具体操作是在音频处理软件中测算音乐小节的长度，然后换算到对应的 BPM 值。如果音乐中存在变化的 BPM，你可以查找其他音游相关谱面的 BPM 表，或者手动测量。
 
@@ -74,7 +70,9 @@ $$
 \frac{120}{\text{Scanline}}\ \text{秒}
 $$
 
-在音频处理软件中找到第一个完整小节的第一拍，通过增减开头的空白，让它出现的时间恰好是每页时长的整数倍。Cytus II 扫描线的出现动画需要一整页，请确保第一个音符在第二页或之后出现。
+找到第一个完整小节的第一拍，让它出现的时间恰好是每页时长的整数倍。Cytus II 扫描线的出现动画需要一整页，请确保第一个音符在第二页或之后出现。
+
+在 Cylheim 的「工具」菜单中选择「对齐音频时间」，把选中的拍点移到算好的目标时间。往后移会在开头补静音，往前移会裁掉开头的一段，记得确认弱起有没有被剪掉。已有谱面时，也可以从谱面右键菜单打开这个工具，保存后谱面会改用对齐后的音频。
 
 - 音乐的第一个音可能落在弱拍上，不是完整小节的开始（参阅：[弱起小节](https://zhuanlan.zhihu.com/p/89747708)），你需要向后寻找一个可参考的重拍，可以考虑节奏鲜明的鼓。同理，如果你在音乐的开头找不到良好的参照，也可以向后寻找重拍。计算时需要留意第一个音的位置。
 - **不推荐** 调整页长或速度来代替音频处理的做法。
@@ -101,7 +99,7 @@ $$
 
 ### 其他注意事项
 
-- 打包发布时需要一段 15 秒左右的预览音频，建议截取较突出的段落，可以加上淡入和淡出。
+- 打包发布时需要一段 15 秒左右的预览音频。选好片段后，可以在「工具」中选择「制作预览音频」，也可以在谱面上右键选择「从此处制作预览音频…」。试听时留意开头和结尾，按需要加上淡入和淡出。
 - 不是所有的音乐都适合 Cytus II 谱面的表现形式，请自行甄别。
 - 请避开有版权问题的音乐，如 Cytus、Cytus II 收录曲、Arcaea 版权曲等。部分曲师不允许使用他们的作品进行自制。如果你已经完成了谱面，请不要在社区公开。
 - [CYTOID BLACKLIST/WHITELIST](https://docs.google.com/spreadsheets/d/1tWktIWXCcCo9_qyo-TJMNVeuYrFFPL71BL0zB5ve-5U/edit#gid=0)
@@ -112,7 +110,7 @@ $$
 
 请记录画师、曲绘 URL 等信息，稍后你需要在 metadata 中填写这些信息。
 
-现在，检查你的工程文件夹，现在你应该有一份对齐了起拍点、有 BPM 信息的 OGG 格式音频，有一张曲绘，可能有一份预览音频。你可以进入 Cylheim，按照教程中介绍的方法新建一个项目（建议保存项目时直接以曲名命名 `.cyl` 文件），新建一个谱面并填写相关信息。你的项目文件结构如下：
+检查一下工程文件夹。现在你应该有一份对齐了起拍点、有 BPM 信息的 OGG 格式音频，有一张曲绘，可能有一份预览音频。如果还没建项目，可以在 Cylheim 中新建项目和谱面，填写相关信息。建议用曲名命名 `.cyl` 文件。你的项目文件结构如下：
 
 ```bash
 .
