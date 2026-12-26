@@ -15,11 +15,9 @@
 
 几乎所有相关软件的使用文档或教程视频都能够在互联网上获取。一部分软件资源可以在 Cytoid 官方群群文件找到。
 
-我会在附录中举例介绍一些软件的使用方法和注意事项，可供参考。
-
 ### 音频工具
 
-免费开源的 [Audacity](https://www.audacityteam.org/) 或 Fl Studio、Adobe Audition 等，可以使用[格式工厂](http://www.pcfreetime.com/formatfactory/CN/index.html)辅助格式转换。
+免费开源的 [Audacity](https://www.audacityteam.org/) 或 FL Studio、Adobe Audition 等，可以使用[格式工厂](http://www.pcfreetime.com/formatfactory/CN/index.html)辅助格式转换。
 
 ### BPM工具
 
@@ -44,57 +42,52 @@ WAV 格式的音频同样适用于制作谱面，但由于其较高的空间占�
 
 ### BPM
 
-在 Cytus II 谱面中，速度和音乐的 BPM（beats per minute）强相关，其值通常为 BPM 的 $2^n$​ ​倍。你可以使用 MixMeister BPM Analyzer 测定音乐 BPM，也可以通过其他途径寻找参照。某些网站会提供音乐的 BPM 信息（如 [sdvx.in](https://sdvx.in/) ），还可以通过 BMS 格式的谱面获取 BPM（推荐 [BMS SEARCH](https://bmssearch.net/) 和 [iBMSC](https://www.cs.mcgill.ca/~ryang6/iBMSC/) ）。
+先测出音乐的 BPM（beats per minute）。你可以使用 MixMeister BPM Analyzer，也可以参考 [sdvx.in](https://sdvx.in/) 等网站提供的信息，或从 BMS 谱面中获取 BPM（推荐 [BMS SEARCH](https://bmssearch.net/) 和 [iBMSC](https://www.cs.mcgill.ca/~ryang6/iBMSC/) ）。
 
 你也可以手动测量 BPM，具体操作是在音频处理软件中测算音乐小节的长度，然后换算到对应的 BPM 值。如果音乐中存在变化的 BPM，你可以查找其他音游相关谱面的 BPM 表，或者手动测量。
 
-请不要使用错误或误差较大的BPM制作谱面。
+请不要使用错误或误差较大的 BPM 制作谱面。
 
 !!! info "BPM 及相关概念"
-    这里引用了 [Cytus II 谱面格式详解](https://cytoid.wiki/zh/charting/chart-json.html)的部分内容。
+    相关定义可参阅 [Cytus II 谱面格式详解](https://cytoid.wiki/zh/charting/chart-json.html)。
 
-    - BPM：Beats Per Minute，每分钟节拍数。
-    - Tick：Cytus II 谱面采用的重要单位，用于对元素进行时间定位。
-    - TimeBase：时基，表示一拍的 Tick 长度，默认为 480。
-        - 显然，你可以由此得出不同节拍音乐需要的页长。
-    - Tempo：速度，表示一拍的持续时间。Cytus II 谱面中记录当前速度的属性。
-        - Tempo 和 BPM 存在转换关系 
-        $$ \text{Tempo}=\frac{60,000,000}{\text{BPM}}$$
-        其中 60,000,000 指的是一分钟的微秒数。
-    - Pagesize：页面长度，表示一页的 Tick 数。
-    - Scanline：线速，扫描线速度。
-        - 扫描线速度是对当前线速的直观描述，页长或 BPM 变化都会导致线速变化。将当前的页长视为 960 Tick，等效的 BPM 即为我们平时说的线速。
-        $$ \frac{\text{960}}{\text{Scanline}}=\frac{\text{Pagesize}}{\text{BPM}}$$
+    - BPM：Beats Per Minute，每分钟的拍数。
+    - Tick：谱面中用来定位音符、页面和事件的时间单位。
+    - TimeBase：时基，表示一拍的 Tick 数，默认为 480。
+    - Tempo：一拍的时长，单位为微秒。每分钟有 60,000,000 微秒，所以 $\text{Tempo}=\frac{60\,000\,000}{\text{BPM}}$。
+    - Pagesize：页长，表示一页的 Tick 数。
+    - Scanline：线速。我们把扫描线走完一页所用的时间，换算成一页两拍时对应的 BPM。默认时基下，两拍为 960 Tick，线速的计算公式为
+
+    $$
+    \text{Scanline}=\text{BPM}\times\frac{960}{\text{Pagesize}}
+    $$
 
 ### 重拍对齐
 
-Cytus II 谱面和音乐的小节是相关的，页面边缘对应小节线。
+以常见的 4/4 拍为例，四分音符为一拍。默认时基下，一小节有 1920 Tick。页长取 960 Tick 时，一小节正好占两页，这个小节的前一页从第一拍开始，后一页从第三拍开始。小节线落在页面边缘，小节中间也会翻页。
 
-你需要正确处理音频，让音乐的第一个 **重拍** 落在页面边缘。这个步骤也叫对齐起拍点。
+处理音频时，我们要让第一个完整小节的**第一拍**落在页面边缘。这个步骤也叫对齐起拍点。
 
-每一页面的时间为
-$$\frac {120} {\rm Scanline} \rm s
+在开头的线速保持不变时，每页的时长为
+
 $$
-Scanline 为当前扫描线速度。你需要在音频处理软件中定位第一个重拍的位置，通过在开头增加或减少空白的方式，使得第一个重拍的时间为起始页面时间的整数倍。Cytus II 扫描线出现动画需要一整页来播放，请确保第一个音（或第一个 note）在第二页或之后出现。
+\frac{120}{\text{Scanline}}\ \text{秒}
+$$
 
-- 音乐的第一个音可能是弱拍，不是完整小节的开始（参阅：[弱起小节](https://zhuanlan.zhihu.com/p/89747708)），你需要向后寻找一个可参考的重拍，可以考虑节奏鲜明的鼓。同理，如果你在音乐的开头找不到良好的参照，也可以向后寻找重拍。计算时需要留意第一个音的位置。
+在音频处理软件中找到第一个完整小节的第一拍，通过增减开头的空白，让它出现的时间恰好是每页时长的整数倍。Cytus II 扫描线的出现动画需要一整页，请确保第一个音符在第二页或之后出现。
+
+- 音乐的第一个音可能落在弱拍上，不是完整小节的开始（参阅：[弱起小节](https://zhuanlan.zhihu.com/p/89747708)），你需要向后寻找一个可参考的重拍，可以考虑节奏鲜明的鼓。同理，如果你在音乐的开头找不到良好的参照，也可以向后寻找重拍。计算时需要留意第一个音的位置。
 - **不推荐** 调整页长或速度来代替音频处理的做法。
 - Cylheim 播放设置中的“音频校准”仅供播放预览使用，不写入谱面属性，使用它来调整延迟会导致最终产出的谱面有严重的延迟问题。
 - 导出音频时请注意格式。
 - 参考[视频教程](https://www.bilibili.com/video/BV1a94y1L7jn/)
 
 !!! info "重拍对齐"
-    在上一个 info 块中，我介绍了 BPM 及相关概念。理解这些概念对正确实现重拍对齐非常重要。
+    假设一首 4/4 拍的歌，BPM 为 120，时基为 480。正常线速下，页长为 960 Tick，线速为 120，一页正好 1 秒。
 
-    如果你已经阅读过 Cylheim 的教程，你会意识到 Cylheim 中变拍、半速和倍速都是通过改变页长（Pagesize）实现的。当页长为默认值 960 Tick 时，扫描线速度为当前 BPM 对应的正常值。当页长加倍时，线速减半，而 BPM 不变。如果你的谱面以半速开始，你填入的 Scanline 应该为 BPM 的两倍。
+    如果以半速开始，BPM 仍然是 120，页长加倍到 1920 Tick，线速就减半到 60，一页需要 2 秒。假设音乐从第一拍开始，想把这一拍放在第二页开头，音频开头就需要留出 2 秒。
 
-    对于并非四拍子的音乐，以三拍子为例，常用的页长将是 720 Tick 和 1440 Tick。如果你不能理解先前的线速换算，这里我提供另一个可以使用的算式：
-
-    $$
-    \frac{60\times\text{拍}}{\text{BPM}}\text{秒}
-    $$
-
-    在重拍前留空这一数值或其整数倍的长度是合适的。
+    遇到 3/4 拍，也可以直接按一页的拍数来算。以四分音符为一拍，页长 720 Tick 对应一拍半，1440 Tick 对应三拍。用每拍的时长（60 除以 BPM，单位为秒）乘以一页的拍数，就能得到每页的时长。
 
 ### 剪歌
 
